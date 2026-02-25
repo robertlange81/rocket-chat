@@ -63,7 +63,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
@@ -88,7 +95,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
@@ -104,7 +118,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
@@ -134,7 +155,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
@@ -150,7 +178,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
@@ -382,7 +417,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
@@ -534,7 +576,14 @@ class User extends Request
             return false;
         }
 
-        return $this->updateOutOfResponse(static::getResponse()->user);
+        $response = static::getResponse();
+
+        // Guard against invalid API response structure
+        if (!is_object($response) || !property_exists($response, 'user')) {
+          return false;
+        }
+
+        return $this->updateOutOfResponse($response->user);
     }
 
     /**
